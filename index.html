@@ -1,4 +1,4 @@
-<index.html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -768,5 +768,29 @@ if (window.claude && claude.use) {
 
 }
 </script>
+<style>
+/* readability: stronger text colors */
+:root{--mut:light-dark(#3f3533,#e2d8d5);--line:light-dark(#cfc5bb,#4a3d39)}
+header.top .sub,header.top #sync{opacity:1!important;color:#fff;font-size:14px}
+.prog{font-size:15px}
+aside #list .ps{color:var(--ink);opacity:.85;font-size:13px}
+aside #list .nm{font-size:15px}
+.pill{font-size:12px}
+.pill.n{background:light-dark(#e6ddd3,#3a2f2c);color:light-dark(#2b2220,#f1ebe8)}
+.pill.p{background:#f6d98a;color:#3d2a00}
+.pill.d{background:#bfe6cb;color:#0b3d1d}
+aside .hint{color:var(--ink);font-size:13px}
+.tools .who small{color:var(--ink);opacity:.85;font-size:13px}
+.meter{color:var(--ink);font-size:13px}
+.stat{color:var(--ink)}
+#pop{color:var(--ink)}
+#pop h4{color:var(--ink);font-size:13px}
+#pop .chip{color:var(--ink);font-size:13px}
+.chip{color:#2a1f0a;font-size:13px}
+input::placeholder,textarea::placeholder{color:var(--mut);opacity:.75}
+#modal label{color:var(--ink)}
+.paper .fcode{font-size:10.5px;color:#000}
+.paper .scale{font-size:12.5px;color:#000}
+</style>
 </body>
 </html>
