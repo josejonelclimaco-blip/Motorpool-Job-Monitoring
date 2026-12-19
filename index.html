@@ -1,4 +1,4 @@
-<index.html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -791,6 +791,11 @@ input::placeholder,textarea::placeholder{color:var(--mut);opacity:.75}
 #modal label{color:var(--ink)}
 .paper .fcode{font-size:10.5px;color:#000}
 .paper .scale{font-size:12.5px;color:#000}
+
+/* form text always black, even if the page loads in compatibility mode */
+.paper table,.paper th,.paper td,.paper li,.paper ul,.paper .desc,.paper .sec p,.paper .sig p,.paper .disc,.paper .inst,.paper .scale,.paper .ftitle{color:#000!important}
+.paper table.info{font-size:inherit}
+.paper .note,.paper .red{color:#a50021!important}
 </style>
 </body>
 </html>
